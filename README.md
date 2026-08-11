@@ -1,2 +1,1 @@
-# Game
-Guess the number game
+# JAVA PROJECTS
