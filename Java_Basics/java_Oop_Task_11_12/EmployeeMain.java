@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class EmployeeMain {
 		public static void main(String[] args) {
-			Employee ep = new Employee()	;
+			
 			Scanner sc = new Scanner(System.in);
 			Employee.enterEmpData();
 			System.out.println();

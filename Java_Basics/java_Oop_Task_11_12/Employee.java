@@ -25,7 +25,7 @@ public class Employee {
 		private static Scanner sc = new Scanner(System.in);
 		private static Employee employeeArr[] = new Employee[5];
 		
-
+		
 		public String getName() {
 			return name;
 		}
@@ -121,8 +121,6 @@ public class Employee {
 		public String toString() {
 			return "Employee [name=" + name + ", age=" + age + ", salary=" + salary + ", empId=" + empId + "]";
 		}
-		
-		
 }
 
 

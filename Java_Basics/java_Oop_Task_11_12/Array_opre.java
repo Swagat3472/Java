@@ -7,7 +7,7 @@ public class Array_opre {
 			int arr[] = new int [5];
 			Array_opre ao = new Array_opre();
 			ao.acceptArrayEle(arr);
-			ao.larNum2Ed(arr);
+			ao.larNum2nd(arr);
 			ao.smallNum2Ed(arr);
 		}
 		public void acceptArrayEle(int arr[]) {
@@ -17,7 +17,7 @@ public class Array_opre {
 				arr[i]= sc.nextInt();
 			}
 		}
-		public void larNum2Ed(int arr[]) {
+		public void larNum2nd(int arr[]) {
 			int temp = 0;
 			for(int i =0 ;i<arr.length;i++) {
 				for(int j =i+1; j<arr.length;j++) {
@@ -28,7 +28,7 @@ public class Array_opre {
 					}
 				}
 			}
-			System.out.println("The 2ed largest Element in array is :"+arr[arr.length-2]);
+			System.out.println("The 2nd largest Element in array is :"+arr[arr.length-2]);
 		}
 		public void smallNum2Ed(int arr[]) {
 			int temp = 0;
@@ -41,7 +41,7 @@ public class Array_opre {
 					}
 				}
 			}
-			System.out.println("The 2ed Smallest Element in array is :"+arr[arr.length-2]);
+			System.out.println("The 2nd Smallest Element in array is :"+arr[arr.length-2]);
 		}
 		
 }
