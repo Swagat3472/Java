@@ -48,9 +48,9 @@ public class Triangle extends GeoShape {
 				this.setSide3(sc.nextDouble());
 			}
 			public boolean isRightAngleTriangle() {
-				if((getSide1()*getSide1())+(getSide2()*getSide1())==(getSide3()*getSide3())
+				if((getSide1()*getSide1())+(getSide2()*getSide2())==(getSide3()*getSide3())
 						||(getSide1()*getSide1())+(getSide3()*getSide3())==(getSide2()*getSide2())
-						||(getSide3()*getSide3())*(getSide2()*getSide2())==(getSide1()*getSide1())) {
+						||(getSide3()*getSide3())+(getSide2()*getSide2())==(getSide1()*getSide1())) {
 					return true;
 				}else
 					return false;
